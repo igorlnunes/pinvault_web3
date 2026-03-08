@@ -1,5 +1,9 @@
 # Cofre de Documentos Descentralizado (Decentralized Document Vault)
 
+## Demonstração
+
+![Demonstração do Cofre de Documentos Descentralizado](docvault_demonstracao.gif)
+
 ## Sobre o Projeto
 
 O **Cofre de Documentos Descentralizado** (IPFS Manager) é uma aplicação web de gerenciamento de arquivos voltada para a privacidade, que utiliza tecnologias Web3 para garantir imutabilidade e prova de autoria a documentos sensíveis.
