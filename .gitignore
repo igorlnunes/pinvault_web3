@@ -39,3 +39,7 @@ pnpm-debug.log*
 # Foundry/Solidity
 broadcast/
 cache/
+
+# Claude Agents
+.claude/
+
