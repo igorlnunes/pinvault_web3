@@ -1,0 +1,31 @@
+# Compiler results
+out/
+cache/
+artifacts/
+build-info/
+
+# Coverage
+coverage/
+coverage.json
+lcov.info
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Development deployments
+broadcast/
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Foundry
+lib/
